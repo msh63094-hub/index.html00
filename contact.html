@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ملك شقورة | تواصل معي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">ملك عوني شقورة</a>
+      <button id="menu-btn">☰</button>
+      <ul id="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+             <li><a href="education.html">التعليم</a></li>
+        <li><a href="experience.html">المهارات والخبرات</a></li>
+        <li><a href="contact.html" class="active">تواصل معي</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>تواصل معي</h2>
+      <p>إذا حابب تتواصل معي، فيك تتواصل معي مباشرة، أو تعبّي النموذج تحت:</p>
+
+      <div class="contact-info">
+        <p>📞 <strong>رقمي:</strong> <a href="tel:056699900000">056699900000</a></p>
+        <p>📍 <strong>العنوان:</strong> غزة - النصر</p>
+      </div>
+
+      <form id="contact-form">
+        <label>الاسم</label>
+        <input type="text" required placeholder="اكتب اسمك">
+
+        <label>الايميل</label>
+        <input type="email" required placeholder="اكتب ايميلك">
+
+        <label>رسالتك</label>
+        <textarea required placeholder="اكتب رسالتك هنا"></textarea>
+
+        <button type="submit">ارسال</button>
+        <p id="form-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ملك شقورة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
